@@ -1,0 +1,6 @@
+services:
+  telnet-website:
+    build: .
+    ports:
+      - "2323:2323"
+    restart: always
